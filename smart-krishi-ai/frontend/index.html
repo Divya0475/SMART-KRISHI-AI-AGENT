@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Krishi AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="overlay">
+
+    <h1>🌾 Smart Krishi AI Assistant</h1>
+
+    <div class="card">
+
+        <div class="inputs">
+            <input type="number" id="N" placeholder="Nitrogen (N)">
+            <input type="number" id="P" placeholder="Phosphorus (P)">
+            <input type="number" id="K" placeholder="Potassium (K)">
+            <input type="number" id="temperature" placeholder="Temperature">
+            <input type="number" id="humidity" placeholder="Humidity">
+            <input type="number" id="ph" placeholder="pH Value">
+            <input type="number" id="rainfall" placeholder="Rainfall">
+            <input type="text" id="city" placeholder="City">
+        </div>
+
+        <button onclick="getPrediction()">🌱 Get Smart Advice</button>
+
+        <div id="result"></div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
